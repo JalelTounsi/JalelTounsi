@@ -23,16 +23,9 @@ Most of my work is in private repositories. Here you'll find my side projects.
 | [apexwave](https://github.com/JalelTounsi/apexwave) | DeFi liquidity aggregator across DEXs and lending protocols, the groundwork for ChainBridge. |
 | [PromptBuilder](https://github.com/JalelTounsi/PromptBuilder) | Structured prompt builder for repeatable LLM workflows. |
 
-### Selected work
-| Project | What it is |
-| --- | --- |
-| [DappBoilerplate](https://github.com/JalelTounsi/DappBoilerplate) | Next.js + RainbowKit + Wagmi dApp starter |
-| [tokenized](https://github.com/JalelTounsi/tokenized) | Asset tokenization contracts (Solidity) |
-| [apexwave](https://github.com/JalelTounsi/apexwave) | DeFi liquidity aggregator across DEXs and lending protocols |
-| [oLLaMaStreamPhi](https://github.com/JalelTounsi/oLLaMaStreamPhi) | Local LLM streaming app with Ollama |
 
 ### Stack
-`Solidity` `Foundry` `TypeScript` `Next.js` `Node.js` `PostgreSQL` `React Native` `Python`
+`Solidity` `Foundry` `TypeScript` `Next.js` `Node.js` `PostgreSQL` `React Native` `Python` `RUST` `Terraform` `Azure` `GCP`
 
 ### NewsLetters
 Two LinkedIn newsletters, one on applied AI and one on blockchain. I write about what I build, what works and what doesn't.
